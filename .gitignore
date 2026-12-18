@@ -1,0 +1,29 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Java / Maven
+backend/target/
+*.class
+
+# Node / Vite
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# IDE / editor local files
+.vscode/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/httpRequests/
+*.iml
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
