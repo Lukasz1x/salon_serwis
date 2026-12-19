@@ -178,3 +178,14 @@ CREATE TABLE invoices (
     CONSTRAINT check_invoice_source CHECK ((sales_order_id IS NOT NULL AND repair_order_id IS NULL) OR (sales_order_id IS NULL AND repair_order_id IS NOT NULL))
 );
 
+-- Seed: default administrator account
+-- Email: admin@dealership.com    Password: Admin123!    (BCrypt, cost 10)
+INSERT INTO users (last_name, first_name, phone, email, hashed_password, role)
+VALUES (
+    'Admin',
+    'Admin',
+    '000000000',
+    'admin@dealership.com',
+    '$2a$10$/rMBGvzCfqkMim5ngE4hQ.xlqdByoyc1jfiFZFXkE9SSg5Eu80up2',
+    'ADMIN'
+);
